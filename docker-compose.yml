@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SITE_NAME: "TechSpace ID"
+        TAGLINE: "Platform belajar teknologi untuk generasi masa depan"
+        LAUNCH_DATE: "17 Agustus 2026"
+        OWNER_NAME: "zidan ar rizki"
+        CONTACT_EMAIL: "251572010025zidanarrizki@student.stmik.tazkia.ac.id"
+        RUNTIME_ENV: "production"
+    container_name: soal-1c-web-1
+    ports:
+      - "8202:80"
+    restart: always
